@@ -5,15 +5,53 @@
 .venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # notebooks
 .ipynb_checkpoints/
 
-# data (keep raw/private data out of git by default)
+# data & local databases (keep raw/private data out of git by default)
 data/
+*.db
+*.sqlite
+*.sqlite3
 
 # spotify auth cache
 .spotipyoauthcache
 
+# frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
 # macOS
 .DS_Store
+
+# Additional environment files
+.env.*
+!.env.example
+
+# Frontend dependencies and build outputs
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Python testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# TypeScript build cache
+*.tsbuildinfo
